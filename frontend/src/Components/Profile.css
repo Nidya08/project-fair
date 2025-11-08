@@ -1,0 +1,44 @@
+.profilepic{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 145px;
+  right: 180px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  color: black;
+  font-size: 16px;
+  border: none;
+}
+
+.remove-btn:hover {
+  background-color: #7b8fac;
+}
+
+.arrow-btn {
+  left: 450px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.save-btn {
+  border: 1px solid #0d6efd;
+  border-radius: 50px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+  background-color: #7b8fac;
+  color: white;
+}

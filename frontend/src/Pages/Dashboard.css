@@ -1,0 +1,7 @@
+.letter {
+  display: inline-block; /* or block */
+}
+
+.letter::first-letter {
+  text-transform: capitalize;
+}
